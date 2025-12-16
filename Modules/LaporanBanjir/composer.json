@@ -1,0 +1,30 @@
+{
+    "name": "nwidart/laporanbanjir",
+    "description": "",
+    "authors": [
+        {
+            "name": "Nicolas Widart",
+            "email": "n.widart@gmail.com"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {
+
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\LaporanBanjir\\": "app/",
+            "Modules\\LaporanBanjir\\Database\\Factories\\": "database/factories/",
+            "Modules\\LaporanBanjir\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Modules\\LaporanBanjir\\Tests\\": "tests/"
+        }
+    }
+}

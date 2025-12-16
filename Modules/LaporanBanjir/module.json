@@ -1,0 +1,11 @@
+{
+    "name": "LaporanBanjir",
+    "alias": "laporanbanjir",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\LaporanBanjir\\Providers\\LaporanBanjirServiceProvider"
+    ],
+    "files": []
+}
